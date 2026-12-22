@@ -1,0 +1,9 @@
+{
+  "nodes": [
+    { "id": "start", "type": "start", "layer": 0, "next": ["fight_1", "chest_1"] },
+    { "id": "fight_1", "type": "normal", "layer": 1, "next": ["fight_2"] },
+    { "id": "chest_1", "type": "chest", "layer": 1, "next": ["fight_2"] },
+    { "id": "fight_2", "type": "normal", "layer": 2, "next": ["boss"] },
+    { "id": "boss", "type": "boss", "layer": 3, "next": [] }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "battles": [
+    {
+      "id": "normal_01",
+      "type": "normal",
+      "zombiePool": ["normal_zombie", "pea_zombie", "ghost_zombie"],
+      "totalZombies": 8
+    },
+    {
+      "id": "hard_01",
+      "type": "hard",
+      "zombiePool": ["normal_zombie", "pea_zombie", "ghost_zombie", "pole_vault_zombie", "bucket_zombie"],
+      "totalZombies": 8
+    },
+    {
+      "id": "boss_01",
+      "type": "boss",
+      "zombiePool": ["boss_zombie", "normal_zombie", "pea_zombie", "ghost_zombie", "pole_vault_zombie", "bucket_zombie"],
+      "totalZombies": 11
+    }
+  ]
+}

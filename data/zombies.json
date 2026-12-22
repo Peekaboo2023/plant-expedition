@@ -1,0 +1,67 @@
+{
+  "zombies": [
+    {
+      "id": "normal_zombie",
+      "name": "普通僵尸",
+      "health": 10,
+      "armor": 0,
+      "attack": 3,
+      "range": 2,
+      "move": 1,
+      "frostVulnerable": false
+    },
+    {
+      "id": "pea_zombie",
+      "name": "豌豆僵尸",
+      "health": 1,
+      "armor": 0,
+      "attack": 12,
+      "range": 5,
+      "move": 1,
+      "frostVulnerable": false
+    },
+    {
+      "id": "ghost_zombie",
+      "name": "幽灵僵尸",
+      "health": 8,
+      "armor": 0,
+      "attack": 3,
+      "range": 2,
+      "move": 1,
+      "effect": "死亡后随机使一个在场僵尸增加一次攻击次数，只限一回合",
+      "frostVulnerable": false
+    },
+    {
+      "id": "pole_vault_zombie",
+      "name": "撑杆僵尸",
+      "health": 6,
+      "armor": 0,
+      "attack": 5,
+      "range": 2,
+      "move": 2,
+      "effect": "如果移动时被单位阻挡，则与该单位交换位置",
+      "frostVulnerable": false
+    },
+    {
+      "id": "bucket_zombie",
+      "name": "铁桶僵尸",
+      "health": 10,
+      "armor": 25,
+      "attack": 5,
+      "range": 2,
+      "move": 1,
+      "frostVulnerable": false
+    },
+    {
+      "id": "boss_zombie",
+      "name": "简笔僵尸",
+      "health": 125,
+      "armor": 0,
+      "attack": 5,
+      "range": 3,
+      "move": 1,
+      "effect": "受到伤害后下一次行动前随机左右移动；每三回合攻击力+5",
+      "frostVulnerable": false
+    }
+  ]
+}

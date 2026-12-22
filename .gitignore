@@ -1,0 +1,15 @@
+build*/
+.vscode/
+.claude/
+.workbuddy/
+*.bak*
+*.backup*
+*.exe
+*.dll
+*.obj
+*.ttf
+*.ttc
+*.otf
+*.log
+battle_debug.txt
+.env

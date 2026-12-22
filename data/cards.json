@@ -1,0 +1,148 @@
+{
+  "cards": [
+    {
+      "id": "pea_shooter",
+      "name": "豌豆射手",
+      "kind": "plant",
+      "cost": 1,
+      "health": 10,
+      "attack": 3,
+      "description": "最远攻击距离 5。",
+      "exhaust": false
+    },
+    {
+      "id": "sunflower",
+      "name": "向日葵",
+      "kind": "plant",
+      "cost": 1,
+      "health": 15,
+      "attack": 0,
+      "description": "每一回合产生一个阳光。",
+      "exhaust": false
+    },
+    {
+      "id": "wall_nut",
+      "name": "坚果墙",
+      "kind": "plant",
+      "cost": 1,
+      "health": 30,
+      "attack": 0,
+      "description": "防御。",
+      "exhaust": false
+    },
+    {
+      "id": "potato_mine",
+      "name": "土豆雷",
+      "kind": "plant",
+      "cost": 1,
+      "health": 1,
+      "attack": 20,
+      "description": "一回合后成长，敌人踩到时自爆造成 20 伤害。",
+      "exhaust": true
+    },
+    {
+      "id": "cherry_bomb",
+      "name": "樱桃炸弹",
+      "kind": "plant",
+      "cost": 3,
+      "health": 1,
+      "attack": 25,
+      "description": "可以种在非草皮区域，立刻爆炸，对周围 3x3 敌人造成 25 伤害。",
+      "exhaust": true
+    },
+    {
+      "id": "melon_pult",
+      "name": "西瓜投手",
+      "kind": "plant",
+      "cost": 4,
+      "health": 16,
+      "attack": 3,
+      "description": "最远攻击距离 5，对目标 3×3 范围内的敌人造成 3 伤害。",
+      "exhaust": true
+    },
+    {
+      "id": "gold_bloom",
+      "name": "黄金蓓蕾",
+      "kind": "plant",
+      "cost": 0,
+      "health": 1,
+      "attack": 0,
+      "description": "立刻获得 3 阳光，之后立即死亡。",
+      "exhaust": false
+    },
+    {
+      "id": "ice_shroom",
+      "name": "寒冰菇",
+      "kind": "plant",
+      "cost": 4,
+      "health": 1,
+      "attack": 0,
+      "description": "种植后，本回合结束结算时冻结同行所有僵尸1回合，使其无法移动攻击。冰冻易伤僵尸受到技能伤害加倍。",
+      "exhaust": true
+    },
+    {
+      "id": "attack",
+      "name": "攻击",
+      "kind": "skill",
+      "cost": 1,
+      "description": "对一个僵尸造成 2 点伤害。",
+      "exhaust": false
+    },
+    {
+      "id": "defend",
+      "name": "防御",
+      "kind": "skill",
+      "cost": 1,
+      "description": "给一个植物增加 4 点护甲。",
+      "exhaust": false
+    },
+    {
+      "id": "sun_shovel",
+      "name": "阳光铲",
+      "kind": "skill",
+      "cost": 1,
+      "description": "杀死一个植物，获得 3 阳光。",
+      "exhaust": true
+    },
+    {
+      "id": "group_up",
+      "name": "抱团",
+      "kind": "skill",
+      "cost": 2,
+      "description": "选择 1 个植物，使其他植物获得该植物一半护甲。",
+      "exhaust": false
+    },
+    {
+      "id": "sonic_boom",
+      "name": "音爆",
+      "kind": "skill",
+      "cost": 2,
+      "description": "对所有敌人造成 4 点伤害。",
+      "exhaust": true
+    },
+    {
+      "id": "overload",
+      "name": "过载",
+      "kind": "skill",
+      "cost": 2,
+      "description": "使一个植物的护甲值变为原来的两倍。",
+      "exhaust": true
+    },
+    {
+      "id": "blood_debt",
+      "name": "血债血偿",
+      "kind": "skill",
+      "cost": 1,
+      "description": "献祭一个植物，对全场敌人造成该植物一半生命值的伤害。",
+      "exhaust": true
+    },
+    {
+      "id": "mobile_roots",
+      "name": "活动根须",
+      "kind": "skill",
+      "cost": 1,
+      "description": "给一个植物加上活动根须，可以移动到任意空我方格子。",
+      "exhaust": true
+    }
+  ]
+}
