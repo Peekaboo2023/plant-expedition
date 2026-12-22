@@ -13,3 +13,4 @@ build*/
 *.log
 battle_debug.txt
 .env
+/assets/battle_background.jpg
